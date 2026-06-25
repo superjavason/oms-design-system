@@ -1,0 +1,28 @@
+{
+  "pkg": "oms-design-system",
+  "globalName": "OmsDS",
+  "shape": "package",
+  "projectId": "97b3078e-d1a3-45b2-aab4-e8c787f1295e",
+  "srcDir": "src/components/ui",
+  "tsconfig": "tsconfig.json",
+  "buildCmd": "node_modules/.bin/tsc -p tsconfig.dts.json",
+  "cssEntry": "src/styles/components.css",
+  "tokensPkg": "oms-design-system",
+  "tokensGlob": "src/styles/tokens.css",
+  "runtimeFontPrefixes": ["Hiragino", "Microsoft YaHei", "PingFang", "Segoe UI", "JetBrains Mono", "Cascadia Code", "SF Mono", "SFMono"],
+  "readmeHeader": ".design-sync/conventions.md",
+  "componentSrcMap": {
+    "Button": "src/components/ui/Button.tsx",
+    "Badge": "src/components/ui/Badge.tsx",
+    "StatusBadge": "src/components/ui/StatusBadge.tsx",
+    "Card": "src/components/ui/Card.tsx",
+    "CardHeader": "src/components/ui/Card.tsx",
+    "CardContent": "src/components/ui/Card.tsx",
+    "CardFooter": "src/components/ui/Card.tsx",
+    "Input": "src/components/ui/Field.tsx",
+    "Select": "src/components/ui/Field.tsx",
+    "Textarea": "src/components/ui/Field.tsx",
+    "Tabs": "src/components/ui/Tabs.tsx",
+    "Pagination": "src/components/ui/Pagination.tsx"
+  }
+}
